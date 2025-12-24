@@ -8,10 +8,10 @@ A dual-mode water quality monitoring and predictive analytics system aligned wit
 
 This system provides **two powerful tools** for NSDWQ compliance monitoring, each designed for different workflows and user needs:
 
-### 1. Batch Report Generator** (`water_analyzer.py`)
+### 1. Batch Report Generator (`water_analyzer.py`)
 Command-line tool for automated report generation and bulk processing
 
-### 2. Interactive Web Dashboard** (`analyzer_reimagined.py`)
+### 2. Interactive Web Dashboard (`analyzer_reimagined.py`)
 Real-time exploration platform with predictive analytics
 
 Both tools implement the **Nigerian Standard for Drinking Water Quality (NIS 554)** published by the Standards Organisation of Nigeria (SON).
